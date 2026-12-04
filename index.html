@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Vinyl Street Co., an independent record shop in Fairfield, Connecticut.">
+  <title>Vinyl Street Co. | Fairfield Record Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="home">
+  <p class="notice">This website was created for educational purposes only and does not represent or reflect the official website of the business.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="wordmark" href="#home">VINYL STREET<span> CO.</span></a>
+    <div class="links">
+      <a href="#explore">Explore</a>
+      <a href="#shop">Shop</a>
+      <a class="button small" href="#visit">Visit</a>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <header class="hero wrap">
+      <img class="logo" src="assets/vsc-logo.webp" alt="" width="104" height="104">
+      <p class="eyebrow">Independent record shop · Fairfield, CT</p>
+      <h1>Vinyl Street Co.</h1>
+      <p class="intro">New and used records, deep cuts, and fresh finds on Post Road.</p>
+      <div class="actions">
+        <a class="button" href="#explore">Explore the store</a>
+        <a class="button outline" href="#visit">Plan your visit</a>
+      </div>
+    </header>
+
+    <section id="explore" class="section wrap" aria-labelledby="explore-title">
+      <h2 id="explore-title">Explore the store</h2>
+      <div class="board">
+        <button class="tile cream" data-dialog="story" aria-haspopup="dialog">Our story</button>
+        <button class="tile yellow" data-dialog="records" aria-haspopup="dialog">Records &amp; more</button>
+        <button class="tile peach" data-dialog="services" aria-haspopup="dialog">Record care</button>
+        <button class="tile red" data-dialog="trades" aria-haspopup="dialog">Sell or trade</button>
+        <button class="tile yellow" data-dialog="events" aria-haspopup="dialog">Events</button>
+        <button class="tile red" data-dialog="social" aria-haspopup="dialog">Social</button>
+        <a class="tile cream" href="#shop">Shop online</a>
+        <a class="tile peach" href="#visit">Hours &amp; directions</a>
+      </div>
+    </section>
+
+    <section id="shop" class="shop section" aria-labelledby="shop-title">
+      <div class="wrap">
+        <h2 id="shop-title">Shop online</h2>
+        <div class="shop-grid">
+          <article><h3>eBay</h3><p>Browse records and other finds from Vinyl Street Co.</p><a href="https://www.ebay.com/str/vinylstreetcafe1">Shop on eBay</a></article>
+          <article><h3>Discogs</h3><p>Browse records by pressing, release, and condition.</p><a href="https://www.discogs.com/seller/VinylStreetCo./profile">Shop on Discogs</a></article>
+          <article><h3>Gift certificates</h3><p>Let a music lover pick their next record.</p><a href="https://www.vinylstreetco.com/vsc-gift-certificates">View gift certificates</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit section wrap" aria-labelledby="visit-title">
+      <h2 id="visit-title">Visit the shop</h2>
+      <div class="visit-grid">
+        <div>
+          <h3>Find us</h3>
+          <address>1895c Post Road<br>Fairfield, CT 06824</address>
+          <p><a href="tel:+12032925785">(203) 292-5785</a><br>
+          <a href="mailto:vsc@vinylstreetco.com">vsc@vinylstreetco.com</a></p>
+          <div class="actions">
+            <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vinyl+Street+Co%2C+1895c+Post+Road%2C+Fairfield%2C+CT+06824">Get directions</a>
+            <a href="https://share.google/aOhPCaIFYAlLHiWW2">Google listing</a>
+          </div>
+        </div>
+        <div>
+          <h3>Regular hours</h3>
+          <dl class="hours">
+            <div><dt>Monday–Tuesday</dt><dd>Closed</dd></div>
+            <div><dt>Wednesday–Saturday</dt><dd>Noon–6 p.m.</dd></div>
+            <div><dt>Sunday</dt><dd>Noon–5 p.m.</dd></div>
+          </dl>
+          <p>Call or email to ask about an appointment outside regular hours.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <strong>Vinyl Street Co.</strong>
+      <div class="links">
+        <a href="https://www.facebook.com/VinylStreetCompany/">Facebook</a>
+        <a href="https://www.instagram.com/vinylstreetcompany/?hl=en">Instagram</a>
+        <a href="https://www.vinylstreetco.com/">Official website</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="story" aria-labelledby="story-title">
+    <form method="dialog"><button class="close" aria-label="Close Our story" autofocus>×</button></form>
+    <h2 id="story-title">Our story</h2>
+    <p>The Fairfield shop opened in 2016 as Vinyl Street Cafe, a record shop and coffee spot. In 2024 it became Vinyl Street Company, a woman-co-owned independent record store.</p>
+    <p><a href="https://www.vinylstreetco.com/about-us">Read more about the store</a></p>
+  </dialog>
+  <dialog id="records" aria-labelledby="records-title">
+    <form method="dialog"><button class="close" aria-label="Close Records and more" autofocus>×</button></form>
+    <h2 id="records-title">Records &amp; more</h2>
+    <p>Dig through new and used vinyl across genres, plus CDs, cassettes, and 8-tracks. The shop also carries posters, stickers, books, memorabilia, and audio accessories.</p>
+    <p><a href="https://www.ebay.com/str/vinylstreetcafe1">Browse the eBay storefront</a></p>
+  </dialog>
+  <dialog id="services" aria-labelledby="services-title">
+    <form method="dialog"><button class="close" aria-label="Close Record care" autofocus>×</button></form>
+    <h2 id="services-title">Record care</h2>
+    <p>Ask the shop about record cleaning, vinyl flattening, or sleeve repair.</p>
+    <p><a href="mailto:vsc@vinylstreetco.com?subject=Record%20care">Email about record care</a></p>
+  </dialog>
+  <dialog id="trades" aria-labelledby="trades-title">
+    <form method="dialog"><button class="close" aria-label="Close Sell or trade" autofocus>×</button></form>
+    <h2 id="trades-title">Sell or trade</h2>
+    <p>Have records to sell or trade? Email the shop with the album titles and their condition.</p>
+    <p><a href="mailto:vsc@vinylstreetco.com?subject=Selling%20or%20trading%20records">Email the shop</a></p>
+  </dialog>
+  <dialog id="events" aria-labelledby="events-title">
+    <form method="dialog"><button class="close" aria-label="Close Events" autofocus>×</button></form>
+    <h2 id="events-title">Events</h2>
+    <p>Check Vinyl Street Co.’s calendar and Facebook page for listening parties, giveaways, and other store events.</p>
+    <ul>
+      <li><a href="https://www.vinylstreetco.com/events-giveaways">Official events page</a></li>
+      <li><a href="https://www.facebook.com/VinylStreetCompany/">Facebook updates</a></li>
+    </ul>
+  </dialog>
+  <dialog id="social" aria-labelledby="social-title">
+    <form method="dialog"><button class="close" aria-label="Close Social" autofocus>×</button></form>
+    <h2 id="social-title">Follow the shop</h2>
+    <p>Find Vinyl Street Co. on Instagram and Facebook for shop news.</p>
+    <ul>
+      <li><a href="https://www.instagram.com/vinylstreetcompany/?hl=en">@vinylstreetcompany on Instagram</a></li>
+      <li><a href="https://www.facebook.com/VinylStreetCompany/">Vinyl Street Company on Facebook</a></li>
+    </ul>
+  </dialog>
+</body>
+</html>
